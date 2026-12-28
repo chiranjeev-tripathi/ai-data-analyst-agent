@@ -1,0 +1,9 @@
+Order_ID,Order_Date,Product,Category,Quantity,Unit_Price,Revenue,Region
+101,2026-01-05,Laptop,Electronics,2,55000,110000,North
+102,2026-01-07,Mouse,Accessories,5,600,3000,West
+103,2026-01-10,Keyboard,Accessories,3,1500,4500,South
+104,2026-01-12,Monitor,Electronics,1,12000,12000,East
+105,2026-02-02,Laptop,Electronics,1,52000,52000,North
+106,2026-02-08,Mouse,Accessories,8,550,4400,West
+107,2026-02-14,Headphones,Accessories,4,2200,8800,South
+108,2026-02-20,Keyboard,Accessories,2,1600,3200,East

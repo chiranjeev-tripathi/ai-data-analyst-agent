@@ -1,0 +1,15 @@
+pandas
+numpy
+openpyxl
+python-dotenv
+streamlit
+plotly
+sqlalchemy
+pyodbc
+google-genai
+langchain
+langchain-google-genai
+langgraph
+fastapi
+uvicorn
+pydantic
