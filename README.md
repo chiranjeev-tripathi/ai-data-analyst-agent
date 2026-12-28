@@ -1,5 +1,4 @@
-﻿# ai-data-analyst-agent
-# AI Data Analyst Agent
+﻿# AI Data Analyst Agent
 
 An end-to-end **Streamlit + Gemini + SQLite** data analysis agent that lets you upload CSV/Excel files, inspect data quality, apply automated cleaning, explore visual distributions, and run **read-only Text-to-SQL** queries with automatic error repair, grounded answer synthesis, and query telemetry.
 
