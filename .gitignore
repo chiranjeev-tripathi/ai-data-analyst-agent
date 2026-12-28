@@ -28,10 +28,6 @@ __pycache__/
 build/
 dist/
 *.egg-info/
-# Build & distribution
-build/
-dist/
-*.egg-info/
 
 # IDE & OS files
 .vscode/
@@ -39,8 +35,3 @@ dist/
 .DS_Store
 Thumbs.db
 
-# IDE & OS files
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
